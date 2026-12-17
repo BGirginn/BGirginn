@@ -23,7 +23,7 @@ Dedicated to bridging the gap between high-level logic and bare-metal hardware. 
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `C++` (Expert), `Rust` (Expert), `C`, `x86/ARM Assembly`, `Python` |
+| **Languages** | `C++` , `Rust` , `C`, `x86/ARM Assembly`, `Python` |
 | **Embedded & IoT** | `ESP32`, `RTOS`, `LoRaWAN`, `Arduino`, `HID Payloads` |
 | **Systems & Tools** | `Arch Linux ARM`, `macOS (Silicon)`, `Git`, `FastAPI` |
 | **Engineering** | `MATLAB`, `ngspice`, `Transformer Analysis`, `PCB Design` |
